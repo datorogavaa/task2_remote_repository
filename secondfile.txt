@@ -4,7 +4,7 @@
 4. git_2: Update and commit any two lines in secondFile.txt.
 5. git_1: Update and commit the same 2 lines with the different info in secondFile.txt
 6. merge branch git_2 to git_1, resolve conflict. Left all (4) modified lines. Commit.
-7. git_1: Add and commit firstFile.txt file with 10 lines.
-8. git_1: Add and commit secondFile.txt file with 10 lines.
+7. updated same line from git_1 branch
+8. updated same line from git_1 branch
 9. merge branch git_1 to git_2
 10. git_2: Update and commit any two lines in secondFile.txt.
