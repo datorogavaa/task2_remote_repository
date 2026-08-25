@@ -1,10 +1,10 @@
-typesetting industry
-. Lorem Ipsum has been the industry's 
-standard dummy text ever since 1966,
-when designers at Letraset and James Mosley,
-the librarian at St Bride Printing Library in London,
-took a 1914 Cicero translation and
-scrambled it to make dummy text for Letraset's Body Type sheets.
-It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged.
-It was popularised thanks to these sheets and more recently
-with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
+1. git_1: Add and commit firstFile.txt file with 10 lines.
+2. git_1: Add and commit secondFile.txt file with 10 lines.
+3. merge branch git_1 to git_2
+4. git_2: Update and commit any two lines in secondFile.txt.
+5. git_1: Update and commit the same 2 lines with the different info in secondFile.txt
+6. merge branch git_2 to git_1, resolve conflict. Left all (4) modified lines. Commit.
+7. git_1: Add and commit firstFile.txt file with 10 lines.
+8. git_1: Add and commit secondFile.txt file with 10 lines.
+9. merge branch git_1 to git_2
+10. git_2: Update and commit any two lines in secondFile.txt
